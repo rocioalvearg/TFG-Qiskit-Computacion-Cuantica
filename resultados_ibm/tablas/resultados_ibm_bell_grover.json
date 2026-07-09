@@ -1,0 +1,59 @@
+{
+    "job_id": "d9644a8tcv6s73djaf00",
+    "backend": "ibm_kingston",
+    "shots": 1024,
+    "estado_final": "DONE",
+    "resultados_ibm": {
+        "bell": {
+            "00": 497,
+            "11": 494,
+            "01": 29,
+            "10": 4
+        },
+        "grover_2q": {
+            "11": 945,
+            "01": 74,
+            "10": 4,
+            "00": 1
+        }
+    },
+    "tabla_transpilacion": [
+        {
+            "circuito": "bell",
+            "profundidad_original": 3,
+            "puertas_original": {
+                "measure": 2,
+                "h": 1,
+                "cx": 1,
+                "barrier": 1
+            },
+            "profundidad_transpilada": 8,
+            "puertas_transpiladas": {
+                "rz": 6,
+                "sx": 3,
+                "measure": 2,
+                "cz": 1,
+                "barrier": 1
+            }
+        },
+        {
+            "circuito": "grover_2q",
+            "profundidad_original": 8,
+            "puertas_original": {
+                "h": 6,
+                "x": 4,
+                "cz": 2,
+                "measure": 2,
+                "barrier": 1
+            },
+            "profundidad_transpilada": 12,
+            "puertas_transpiladas": {
+                "rz": 12,
+                "sx": 6,
+                "cz": 2,
+                "measure": 2,
+                "barrier": 1
+            }
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "bell": {
+        "counts": {
+            "11": 517,
+            "00": 507
+        },
+        "resumen_circuito": {
+            "nombre": "bell",
+            "num_qubits": 2,
+            "profundidad": 3,
+            "puertas": {
+                "measure": 2,
+                "h": 1,
+                "cx": 1,
+                "barrier": 1
+            }
+        }
+    },
+    "grover_2q": {
+        "counts": {
+            "11": 1024
+        },
+        "resumen_circuito": {
+            "nombre": "grover_2q",
+            "num_qubits": 2,
+            "profundidad": 8,
+            "puertas": {
+                "h": 6,
+                "x": 4,
+                "cz": 2,
+                "measure": 2,
+                "barrier": 1
+            }
+        }
+    }
+}
